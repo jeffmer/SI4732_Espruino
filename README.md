@@ -6,10 +6,10 @@ These all-band (FM,LW,MW,SW with SSB) radios (see pictures below) are available 
 
 There is an extensive well documented Arduino library for the SI4732 and a sketch which implements the firmware running on the ATS25. The firmware can easily be updated from Arduino via the USB-C ports on the radios. However, the combined library and sketch  is over 10,000 lines of C++ which makes it cumbersome to change so the Espruino versions are to faciltate experimentation. The Espruino implementation is not as responsive as the Arduino software, however, it permits rapid change using the [Espruino IDE](https://www.espruino.com/ide/).
 
-![ATS25](ats25/README.md) 
+[ATS25](ats25/README.md) 
 
 
-![ATS100](ats100/README.md) 
+[ATS100](ats100/README.md) 
 
 
 
